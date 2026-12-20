@@ -24,7 +24,7 @@ status: rule
 
 - "let's set that as how we do our videos" (Sat Dec 19 2026)
 - "the opening should match the closing" (Sat Dec 19 2026)
-- "it should be consistent through all of it" (Sat Dec 19 2026)
+- "through all of it" (Sat Dec 19 2026, on keeping videos consistent)
 - "That's a different video for a different part of the app… Don't get distracted by it." (Sat Dec 19 2026)
 
 ## Where it stops

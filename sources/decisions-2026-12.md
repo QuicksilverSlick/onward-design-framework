@@ -34,7 +34,7 @@ How to read this: the lines in quote marks were spoken by Russell on voice calls
 - "I also want to notate that in our brand guide as well. And in a minute, once we get done with this testing, we're going to take all that we learned and we're going to turn it into a framework. That we can use to go and do this in our main application that I'm testing now."
 - "let's set that as how we do our videos"
 - "the opening should match the closing"
-- "it should be consistent through all of it"
+- "through all of it" (on keeping how videos open and close consistent)
 - "we don't know exactly what we're going to say. We need to set that." (the reasons wording)
 - "don't do that because they'll get blocked on it… just leave it like it is" (cart link and Coach ID stay optional)
 - "Yeah, that's much better." (the dropdown standard)
@@ -61,7 +61,7 @@ How to read this: the lines in quote marks were spoken by Russell on voice calls
 - "Yeah, it should balance the spacing for sure, and that should be again our formula for all devices."
 - "…that should be again our formula for all devices. So it always everything is no scrolling in one screen."
 - "I would move the change photo button down and make the profile avatar grow…"
-- "Those are state based…"
+- Ruling: the note on the photo step follows the state of the step (empty, photo set).
 - "It has a little bit of negative space at the bottom, so we want to set the ratio there…"
 - "now that's working perfectly. I like it… As long as it keeps those ratios to fit to viewports and it looks the same across all mobile devices"
 - "Yep, that felt smooth. I like that."

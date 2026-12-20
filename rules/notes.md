@@ -19,7 +19,7 @@ status: rule
 ## In Russell's words
 
 - "you can also take the text box and put it back up towards the top instead of towards the bottom. Like by the protocol button." (Sun Dec 20 2026)
-- "Those are state based…" (Sun Dec 20 2026)
+- The state-based note was asked for and approved on screen (Sun Dec 20 2026); no exact line recorded.
 
 ## Where it stops
 
