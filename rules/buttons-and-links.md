@@ -19,7 +19,8 @@ status: rule
 - A link that sits above a button keeps about 22px of space between them.
 - A down arrow in glass sits 2px low to look centred, because the glass is lit from above.
 - A picked answer shows the small glass tick box. A lone tick box is centred on its row.
-- Every tap target is at least 48px tall.
+- Sizes: the main button is 44px tall (the smallest comfortable tap height, so it goes no lower), an outline button 48px, an answer 56px, a quiet link's tap area 48px. Corners are 16px. See [tokens](../tokens/tokens.md).
+- Only the next step has the ring. Every other button is the same glass without it.
 
 ## In Russell's words
 
@@ -29,11 +30,12 @@ status: rule
 
 ## Where it stops
 
-- Dark Onward screens. The classic gold buttons still stand on the marketing pages until the brand UI is redone.
+- Glass buttons are the dark theme. In the light theme the code gives a solid ink main button and blue outline buttons; Russell has not reviewed the light onboarding screens.
+- Screens not yet rebuilt are converted with [convert-old-to-new](convert-old-to-new.md).
 
 ## Code
 
-`onward-onboarding.css` (`[data-ow-next]`, `[data-ow-quiet]`, `[data-ow-tick]`, `[data-ow-inset]`).
+`src/components/experience-pilot/onward/onward-onboarding.css` (`[data-ow-next]`, `[data-ow-quiet]`, `[data-ow-tick]`, `[data-ow-inset]`).
 
 ## Related
 

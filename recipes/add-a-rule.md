@@ -22,11 +22,12 @@ Do NOT load: the other rules, except the one being changed.
 2. If a rule already covers it, change that rule. Otherwise copy `_templates/rule.md` to `rules/<slug>.md`.
 3. Fill every section in `_meta/schema.md`. A number goes in `tokens/tokens.md`.
 4. A rule he approved by seeing it built says so; do not write a quote he did not say.
-5. Run `python -I _tools/index.py principles rules recipes` and `python -I _tools/links.py`.
+5. Run `python -I _tools/index.py principles rules recipes screens` and `python -I _tools/links.py`.
 
 ## Outputs
 
 - The rule file, the line in `sources/`, the rebuilt `_index.md` files.
+- Then version and save it with [update-the-framework](update-the-framework.md), steps 8 to 11.
 
 ## Check
 

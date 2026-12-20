@@ -22,6 +22,8 @@ How to read this: the lines in quote marks were spoken by Russell on voice calls
 
 ## Sat Dec 19 2026
 
+- "the buttons do not follow our branding guide" (on the onboarding buttons; kept in the code comment beside the button rule)
+
 - "So we should only have one step counter."
 - "an 85% completion rate on all your habits. Sleep, water, steps."
 - "a clean, single screen, no scroll experience where we can."

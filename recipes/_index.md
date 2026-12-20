@@ -6,4 +6,5 @@
 - [Build or change a screen](build-a-screen.md) - Build a step or screen in the Onward look so it matches every rule and fits every phone. (rule)
 - [Check a screen fits every phone](check-a-screen-on-phones.md) - Prove a screen has no scroll and keeps its structure at the three check heights, in every state. (rule)
 - [Place or change a video](place-a-video.md) - Put a video into a step so it opens, closes and can be replayed the standard way. (rule)
+- [Update the framework](update-the-framework.md) - Bring the framework up to date after a screen is added or reworked, check it, version it and save it to git. (rule)
 - [Write words a member reads](write-member-copy.md) - Write screen text, a message or a script in the brand's words. (rule)

@@ -30,7 +30,7 @@ status: rule
 
 ## Code
 
-`src/components/experience-pilot/onward/onward-onboarding.css` (`[data-ow-next]`); sizes in [tokens](../tokens/tokens.md).
+`src/components/experience-pilot/onward/onward-today.css` draws it (`ow-beam`); `onward-onboarding.css` places it (`[data-ow-next]`, `[data-step=now]`, `[data-ow-tick]`). Mark the one next action with the `data-ow-next` attribute. Sizes in [tokens](../tokens/tokens.md).
 
 ## Related
 

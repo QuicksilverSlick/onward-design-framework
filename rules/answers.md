@@ -19,6 +19,8 @@ status: rule
 - Reasons come first with one "Okay, I understand" button; then the answers open.
 - Answers stay grouped at their normal spacing. Spare height never spreads them apart or makes them bigger.
 - A member who has already answered is not asked to confirm again in a later pop-up.
+- No "saved" message. The next screen is the proof an answer saved; success toasts are hidden on these screens. Error messages still show.
+- Nothing is ever picked for the member. A recommended answer shows the ring and a Recommended tag, not a tick.
 
 ## In Russell's words
 

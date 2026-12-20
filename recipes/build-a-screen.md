@@ -19,7 +19,7 @@ One job: produce one screen that follows the framework.
 - Reference (every run): `rules/buttons-and-links.md`
 - Reference (every run): `tokens/tokens.md`
 
-Load as the screen needs them: `rules/answers.md` (it asks a question), `rules/step-counter.md` and `rules/step-change.md` (it is a step in a flow), `rules/forms-and-dropdowns.md` (it has fields), `rules/notes.md` (it explains something), `rules/photos-and-pictures.md`, `rules/video.md`, `rules/celebration.md`, `rules/wording.md` (any words).
+Load as the screen needs them: `screens/onboarding.md` (the worked example: copy the step most like yours), `rules/convert-old-to-new.md` (the screen exists in the old look), `rules/answers.md` (it asks a question), `rules/step-counter.md` and `rules/step-change.md` (it is a step in a flow), `rules/forms-and-dropdowns.md` (it has fields), `rules/notes.md` (it explains something), `rules/photos-and-pictures.md`, `rules/video.md`, `rules/celebration.md`, `rules/wording.md` (any words).
 
 Do NOT load: `sources/`, rules the screen does not use.
 
@@ -37,6 +37,7 @@ Do NOT load: `sources/`, rules the screen does not use.
 
 - The screen, in the app's own repo.
 - A short list: which rules it uses, and anything no rule covered.
+- Once Russell approves the screen, record it with [update-the-framework](update-the-framework.md).
 
 ## Check
 

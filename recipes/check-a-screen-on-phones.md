@@ -21,7 +21,7 @@ Do NOT load: anything else.
 2. At each one, in every state of the screen (nothing picked, each answer picked, each thing opened), read `document.documentElement.scrollHeight` and `window.innerHeight`. Scroll height greater than inner height is a fail; write down by how many pixels.
 3. Read the top edge of the counter, the title and the box. They must match the same three numbers on the neighbouring steps at that viewport.
 4. Confirm exactly one element carries the ring, plus the current step circle.
-5. Confirm every tap target is at least 48px tall.
+5. Confirm tap heights against `tokens/tokens.md`: main button 44px, outline buttons, rows and quiet links 48px, answers 56px.
 6. Turn on reduced motion and confirm nothing moves except the step change itself.
 7. Read the browser console. A duplicate `view-transition-name` or an aborted transition is a fail.
 

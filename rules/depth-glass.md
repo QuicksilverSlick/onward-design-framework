@@ -25,12 +25,12 @@ status: rule
 
 ## Where it stops
 
-- "For now": live on the onboarding flow, dark theme only.
+- "For now": built on the onboarding flow, dark theme only. The light theme is a plain white page with ink text and no glass.
 - No lens-style bending at the card edges: that needs an SVG filter Safari will not run.
 
 ## Code
 
-The end of `src/components/experience-pilot/onward/onward-onboarding.css`. To take it to other screens, move those rules to `onward.css` and widen the selector.
+`src/components/experience-pilot/onward/onward-onboarding.css` ("Depth" comments; exact values in [tokens](../tokens/tokens.md)). To take it to other screens, move those rules to `onward.css` and widen the selector.
 
 ## Related
 
