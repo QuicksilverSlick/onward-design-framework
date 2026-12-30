@@ -2,6 +2,14 @@
 
 Newest first. Each entry names the app commit the framework was checked against. How to add one: [update-the-framework](recipes/update-the-framework.md).
 
+## 0.3 - Wed Dec 30 2026, 4:58 PM CT
+
+Claude account: primary (c3a9b36c), session f811360d.
+Only the celebration rule was checked, against Metabolic-reset commit `d610654b` on `main`. Everything else still matches the commit named under 0.2.
+
+- New: `snippets/glitter.html`, the glitter burst as one block of plain JavaScript, for presentations and pages outside the app.
+- `rules/celebration.md`: the glitter goes off when the top person on each board and the top team are revealed.
+
 ## 0.2 - Sun Dec 20 2026, 2:10 PM CT
 
 Claude account: russelledeming@gmail.com, session 47f46137.

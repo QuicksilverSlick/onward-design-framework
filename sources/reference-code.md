@@ -8,7 +8,7 @@ status: rule
 
 Written by the primary Claude account (russelledeming@gmail.com), session 47f46137, Sun Dec 20 2026 2:00 PM CT.
 
-The rules were worked out on the onboarding flow of the 28 Day Reset app. That code is the reference; this framework holds no code.
+The rules were worked out on the onboarding flow of the 28 Day Reset app. That code is the reference; this framework holds no app code, only the copyable effects in `snippets/`.
 
 | What | Where |
 |---|---|

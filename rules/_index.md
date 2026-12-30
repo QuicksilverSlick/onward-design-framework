@@ -3,7 +3,7 @@
 
 - [A tap on an answer saves it and moves on](answers.md) - Answers are tapped, not confirmed with a button; other answers start folded; a changed answer holds half a second before the step moves. (rule)
 - [Tappable things are glass](buttons-and-links.md) - Every button is glass, the next-step button is clear glass inside the ring, quiet links are soft grey with a small icon, and buttons never grow. (rule)
-- [Celebrate with glitter and the glass tick](celebration.md) - A finish is marked with fine shimmering glitter and the large glass tick box, not cartoon confetti. (rule)
+- [Celebrate with glitter and the glass tick](celebration.md) - A finish is marked with fine shimmering glitter and the large glass tick box, and a winner reveal with the same glitter, not cartoon confetti. (rule)
 - [Colour means something, or it is not there](colour-meanings.md) - Four colours with four jobs (blue tap, green done, gold earned, orange-red urgent); surfaces have none; the ring is the one next step; quiz colours choose the path. (rule)
 - [Converting an old element to Onward](convert-old-to-new.md) - How to turn an element from the old navy and gold look into its Onward equivalent - a lookup table, element by element. (rule)
 - [Glass cards over a lit page](depth-glass.md) - The page is lit from the top with slow white light behind it, cards are glass, and surfaces carry no colour. (rule)
