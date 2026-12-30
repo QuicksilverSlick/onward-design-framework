@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onward glitter burst</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 24px; text-align: center; background: #17181a; color: #f4f4f2; font: 18px "Instrument Sans", "Open Sans", system-ui, sans-serif; }
+  #winner { font-size: 48px; font-weight: 700; visibility: hidden; }
+  button { font: inherit; padding: 12px 24px; }
+</style>
+<div id="winner">Top team</div>
+<button id="reveal">Reveal the winner</button>
+<button id="mega">Mega reveal</button>
+
+<!-- COPY FROM HERE: paste once, before the end of the page. No library, no download, works offline. -->
+<script>
+/*
+ * Onward glitter burst. Same layers and numbers as glitter() in the 28 Day Reset app, a little larger on a big screen.
+ * Call it once, at the moment the winner appears:
+ *   glitter(document.querySelector('#winner'))   bursts from that element
+ *   glitter()                                    bursts from the middle of the screen
+ *   glitter(element, true)                       the mega burst: four bursts that fill the screen
+ * For a claude.ai Slides deck use glitter-slides.html instead. The function is the same in both files: change both.
+ * Shows nothing for someone whose device asks for less motion.
+ *
+ * Particle movement adapted from canvas-confetti 1.9.4, ISC License, Copyright (c) 2020, Kiril Vatev.
+ * Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+ * granted, provided that the above copyright notice and this permission notice appear in all copies.
+ * THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+ * INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+ * AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+ * PERFORMANCE OF THIS SOFTWARE.
+ */
+function glitter(from, mega) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const canvas = document.createElement('canvas');
+  canvas.setAttribute('aria-hidden', 'true');
+  canvas.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:2147483647';
+  (document.fullscreenElement || document.body).append(canvas); // still seen when one slide is full screen
+  const W = canvas.width = innerWidth, H = canvas.height = innerHeight, ctx = canvas.getContext('2d');
+  const box = from && from.getBoundingClientRect();
+  const X = box ? box.left + box.width / 2 : W * .5, Y = box ? box.top + box.height / 2 : H * .45;
+  // Pieces and reach grow on a big screen; the mega burst reaches the corners. Phones keep the app's own size.
+  const big = Math.max(1, Math.hypot(W, H) / (mega ? 1000 : 1700));
+  const shine = ['#ffffff', '#f4f4f5', '#d4d4d8', '#e8dcc0'], flecks = [...shine, '#ff5733', '#33ff57', '#3357ff', '#f1c40f'];
+  const both = ['circle', 'square'], square = ['square'], rnd = Math.random;
+  let bits = [];
+  const puff = (x, y, n, colors, shapes, size, speed, decay, gravity, life, drift = 0) => {
+    for (let i = 0; i < n; i++) bits.push({
+      x, y, size: size * 10 * big, decay, gravity: gravity * 3 * big, life, drift: drift * big, age: 0,
+      v: speed * big * (.5 + rnd()), dir: rnd() * 2 * Math.PI,
+      color: colors[i % colors.length], round: shapes[Math.floor(rnd() * shapes.length)] === 'circle',
+      wobble: rnd() * 10, wobbleBy: Math.min(.11, rnd() * .1 + .05), tilt: (rnd() * .5 + .25) * Math.PI,
+    });
+  };
+  const later = []; // [milliseconds from the start, what to add]
+  const burst = (at, x, y, much) => {
+    later.push([at, () => {
+      puff(x, y, 440 * much, shine, both, .28, 36, .9, .35, 280, .2); // dust that hangs
+      puff(x, y, 240 * much, flecks, both, .45, 27, .91, .55, 230);   // flecks that tumble
+      puff(x, y, 60 * much, flecks, square, .8, 18, .93, .9, 190);    // larger pieces, first to fall
+    }], [at + 140, () => puff(x, y, 200 * much, shine, both, .22, 16, .93, .25, 300, -.2)]); // a softer second puff
+  };
+  burst(0, X, Y, mega ? 1.8 : 1);
+  if (mega) { // then one from each side, and a last one from the winner
+    burst(600, W * .16, H * .4, .8);
+    burst(1200, W * .84, H * .4, .8);
+    burst(1900, X, Y, 1.2);
+  }
+  for (let i = 0; i < (mega ? 30 : 9); i++) later.push([220 + i * 110, () => // shimmer: small glints inside the cloud
+    puff(X + (rnd() - .5) * (mega ? .9 : .5) * W, Y + (rnd() - .5) * (mega ? .7 : .34) * H, 12, ['#ffffff'], square, .34, 5, .9, .15, 45)]);
+  later.sort((a, b) => a[0] - b[0]);
+  let last = 0, clock = 0;
+  requestAnimationFrame(function frame(now) {
+    if (now - last < 15.6) return requestAnimationFrame(frame); // 60 steps a second on any screen
+    last = now;
+    while (later.length && clock >= later[0][0]) later.shift()[1]();
+    clock += 1000 / 60;
+    ctx.clearRect(0, 0, W, H);
+    bits = bits.filter((b) => {
+      b.x += Math.cos(b.dir) * b.v + b.drift;
+      b.y += Math.sin(b.dir) * b.v + b.gravity;
+      b.v *= b.decay; b.wobble += b.wobbleBy; b.tilt += .1;
+      const wx = b.x + b.size * Math.cos(b.wobble), wy = b.y + b.size * Math.sin(b.wobble), r = (rnd() + 2) * big;
+      const tx = r * Math.cos(b.tilt), ty = r * Math.sin(b.tilt);
+      ctx.globalAlpha = 1 - b.age++ / b.life;
+      ctx.fillStyle = b.color;
+      ctx.beginPath();
+      if (b.round) ctx.ellipse(b.x, b.y, Math.abs(wx - b.x) * .6, Math.abs(wy - b.y) * .6, Math.PI / 10 * b.wobble, 0, 2 * Math.PI);
+      else {
+        ctx.moveTo(Math.floor(b.x), Math.floor(b.y));
+        ctx.lineTo(Math.floor(wx), Math.floor(b.y + ty));
+        ctx.lineTo(Math.floor(wx + tx), Math.floor(wy + ty));
+        ctx.lineTo(Math.floor(b.x + tx), Math.floor(wy));
+      }
+      ctx.fill();
+      return b.age < b.life;
+    });
+    if (bits.length || later.length) requestAnimationFrame(frame);
+    else canvas.remove();
+  });
+}
+</script>
+<!-- COPY TO HERE -->
+
+<script>
+  // Example: show the winner, then set off the glitter from the winner's name.
+  const winner = document.querySelector('#winner');
+  const reveal = (mega) => { winner.style.visibility = 'visible'; glitter(winner, mega); };
+  document.querySelector('#reveal').onclick = () => reveal(false);
+  document.querySelector('#mega').onclick = () => reveal(true);
+</script>
+</html>

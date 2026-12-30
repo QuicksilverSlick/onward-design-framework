@@ -1,6 +1,6 @@
 ---
 type: source
-description: Russell's design decisions from the onboarding work, Dec 17-20 2026, in his words where they were recorded.
+description: Russell's design decisions from the onboarding work, Dec 17-30 2026, in his words where they were recorded.
 status: rule
 ---
 
@@ -75,3 +75,12 @@ How to read this: the lines in quote marks were spoken by Russell on voice calls
 - "it transitions too fast. We need a partial pause like on our other pages where once that's selected, it doesn't just immediately jump to the other one. It needs to match the dynamic of the other ones."
 - "there's that weird like frosted glass plane glitch that we've had before where it temporarily flashes up what appears to be like a frosted screen."
 - Ruling, on this framework: cover everything (look and layout, next action forward, wording, motion); treat everything built and not rejected as a rule; base it on the onboarding work first and adjust when the brand UI is redone; keep it separate from the onboarding code; it should end up where the co-owner's Claude can read it, so it can replace the brand guide he uses for video.
+
+## Wed Dec 30 2026
+
+Added by the primary Claude account (c3a9b36c), session f811360d. Said on a voice call about the glitter, for an awards presentation.
+
+- "It should do that whenever it reveals like the top person in each one of the ones."
+- "Or the team."
+- "And add a mega glitter explosion to it too, so it's like a you know it's like a huge glitter I don't know explosion celebration whatever."
+- Ruling: the glitter goes into this framework, with the code, as part of how we build things.
