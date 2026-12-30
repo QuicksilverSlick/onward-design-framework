@@ -29,7 +29,7 @@ The rules for how every 28 Day Reset surface looks, moves and reads, so any agen
 | placing or changing a video in the app | [place-a-video](recipes/place-a-video.md) | its check |
 | writing words a member reads | [write-member-copy](recipes/write-member-copy.md) | its check |
 | planning or designing a video | [brief-a-video](recipes/brief-a-video.md) | its check |
-| revealing a winner, or adding the glitter burst to any page or presentation | [celebration](rules/celebration.md), then copy [glitter.html](snippets/glitter.html) | |
+| revealing a winner, or adding the glitter burst to any page or presentation | [celebration](rules/celebration.md), then copy [glitter-slides.html](snippets/glitter-slides.html) for a claude.ai Slides deck, [glitter.html](snippets/glitter.html) for any other page | |
 | looking for one rule | [rules index](rules/_index.md) | the rule |
 | recording a new decision | [add-a-rule](recipes/add-a-rule.md) | its check |
 | updating this after a screen was added or reworked | [update-the-framework](recipes/update-the-framework.md) | its check |

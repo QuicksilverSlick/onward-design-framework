@@ -82,4 +82,5 @@ Added by the primary Claude account (c3a9b36c), session f811360d. Said on a voic
 
 - "It should do that whenever it reveals like the top person in each one of the ones."
 - "Or the team."
+- "And add a mega glitter explosion to it too, so it's like a you know it's like a huge glitter I don't know explosion celebration whatever."
 - Ruling: the glitter goes into this framework, with the code, as part of how we build things.
